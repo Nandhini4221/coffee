@@ -1,0 +1,345 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    
+}
+.parent1{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding: 50px;
+}
+#child1 p{
+    font-size: 30px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#child2 ol{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+#child2 ol li{
+    margin-top: 10px;
+  list-style: none;
+  color: gray;
+  &:hover{
+    color:white;
+  }
+}
+#child3 p{
+    margin-top: 20px;
+}
+#child3{
+    border: 20px;
+    background-color: rgb(58, 56, 56);
+    width: 160px;
+    height: 50px;
+    border-radius: 20px;
+    text-align: center;
+}
+ hr{
+    width: 70px;
+    height:-5px;
+    flex-direction:column;
+    margin-left: 60px;
+    margin-top: 50px;
+} 
+.parent2{
+    display: flex;
+    justify-content: space-between;
+    padding: 2px;
+}
+#child4{
+    display: flex;
+    justify-content:space-between;
+}
+#child4 p{
+    font-style: italic;
+    width: 250px;
+    color:gainsboro;
+    font-size: 30px;
+    margin-top: -20px;
+    margin-left: 160px;
+}
+
+#child4 h3{
+    margin-top: 80px;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 180px;
+    margin-left: -160px;
+    color: white;
+               transition: all 0.5s;
+  position: relative;
+  &:hover {
+    box-shadow: 0 0 20px palevioletred;
+    transform: translateY(-50px);
+  }
+}
+
+#child6{
+
+    padding: 40px;
+}
+#child6 img{
+     width: 350px;
+    height: 200px;
+    margin-top: -60px;
+    margin-left: 60px;
+      align-items: center;
+           transition: all 0.5s;
+  position: relative;
+  &:hover {
+    box-shadow: 0 0 20px violet;
+    transform: translateY(-50px);
+  }
+
+}
+#child6 hr{
+    width:350px;
+   
+}
+#child6 p{
+    color: white;
+    width: 350px;
+    margin-top: 20px;
+    margin-left: 70px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.parent3{
+    display: flex;
+    padding: 60px;
+    
+}
+#child7 h2{
+     color: gray;
+     font-size: 30px;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#child7 h1{
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    font-size: 70px;
+
+}
+#child7 img{
+    width: 400px;
+    height: 500px;
+    margin-top: 100px;
+}
+#child8 p{
+    color: white;
+    width: 500px;
+    height: 400px;
+    margin-left: 300px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 20px;
+    font-size: 20px;
+
+}
+
+.parent5{
+     color: white;
+    padding: 60px;
+}
+#child11 h1{
+
+     color: white;
+     font-size: 70px;
+}
+#child11 h2{
+     color: gray;
+     font-size: 30px;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 200px;
+} 
+#child12 img{
+   width: 300px;
+   height: 300px;
+   margin-top: 50px;
+     transition: all 0.5s;
+  position: relative;
+  &:hover {
+    box-shadow: 0 0 20px rgb(3, 163, 226);
+    transform: translateY(-50px);
+  }
+
+}
+#child12{
+    display: flex;
+    flex-direction: row;
+}
+
+.parent6{
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+}
+.parent7{
+    display:flex;
+    color: white;
+    /* justify-content: space-between; */
+    padding: 40px;
+    gap: 250px;
+}
+
+#child14 img{
+     width: 80px;
+     height: 80px;
+     border-radius: 50px;
+     margin-top: 100px;
+}
+#child14 h6{
+    margin-left: 110px;
+    margin-top: -60px;
+
+}
+#child14 p{
+    margin-left: 110px;
+    margin-top: 10px;
+}
+#child15 img{
+    gap: 30px;
+     width: 80px;
+     height: 80px;
+     border-radius: 50px;
+     margin-top: 100px;
+}
+#child15 h6{
+    margin-left: 110px;
+    margin-top: -60px;
+
+}
+#child15 p{
+    margin-left: 110px;
+    margin-top: 10px;
+}
+#child16 img{
+    gap: 30px;
+     width: 80px;
+     height: 80px;
+     border-radius: 50px;
+     margin-top: 100px;
+}
+#child16 h6{
+    margin-left: 110px;
+    margin-top: -60px;
+
+}
+#child16 p{
+    margin-left: 110px;
+    margin-top: 10px;
+}
+.parent8{
+    display: flex;
+    color: white;
+    padding: 30px;
+    gap: 160px;
+    /* justify-content: space-around; */
+}
+#child17{
+    width: 350px;
+    height: 350px;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+    .parent9 {
+      background-color: #1a1a1a; 
+      width: 500px;
+      height: 200px;
+      padding: 40px;
+      margin-left: 400px;
+      text-align: center;
+    }
+
+    .parent9 h2 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #e0e0e0;
+    
+    }
+
+    .parent9 p {
+      margin-bottom: 20px;
+      font-size: 16px;
+      color: #b0b0b0;
+    }
+
+    .parent10 {
+      display: flex;
+      width: 400px;
+      margin: 0 auto;
+      border-radius: 30px;
+      overflow: hidden;
+      background-color: #2a2a2a;
+    }
+
+    .parent10 input {
+      flex: 1;
+      padding: 15px 20px;
+      border: none;
+      outline: none;
+      background: transparent;
+      color: #ccc;
+      font-size: 16px;
+    }
+
+    .parent10 button {
+      background-color: #406a5c;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .parent10 button:hover {
+      background-color: #34584b;
+      
+    }
+    .parent11 {
+        display: flex;
+    
+    }
+    #child18{
+        color: white;
+        padding: 60px;
+        margin-top: 80px;
+    }
+    #child19{
+        padding:60px;
+        margin-left: 30px;
+        margin-left: 200px;
+    }
+    #child19 h3{
+        color:rgb(13, 46, 13);
+        margin-top: 70px;
+        gap: 40px;
+        
+    }
+    #child19 p{
+        color: white;
+        margin-top: 20px;
+    
+    }
+    #child20{
+        padding:60px;
+        margin-left: 200px;
+    }
+    #child20 h3{
+         color:rgb(13, 46, 13);
+        margin-top: 70px;
+        gap: 70px; 
+    }
+    #child20 p{
+         color: white;
+        margin-top: 20px;
+    }
